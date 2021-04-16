@@ -352,8 +352,8 @@ This list is a copy of part of the [http://oad.simmons.edu Open Access Directory
 
 Footnotes:
 
-1. Annals of Global Health was published formerly as 'The Mount Sinai Journal of Medicine'
-2. Annals of Global Health has since converted back to full OA with another publisher
-3. Journal of High Energy Physics (JHEP) has since converted back to full OA
-4. For Journal of High Energy Physics (JHEP), Institute of Physics (IoP) were the publisher at the time of the OA to TA conversion
-5. The BMJ has since converted back to OA for all research articles
+1. Annals of Global Health was published formerly as 'The Mount Sinai Journal of Medicine' <br><br/>
+2. Annals of Global Health has since converted back to full OA with another publisher <br><br/>
+3. Journal of High Energy Physics (JHEP) has since converted back to full OA <br><br/>
+4. For Journal of High Energy Physics (JHEP), Institute of Physics (IoP) were the publisher at the time of the OA to TA conversion <br><br/>
+5. The BMJ has since converted back to OA for all research articles <br><br/>
