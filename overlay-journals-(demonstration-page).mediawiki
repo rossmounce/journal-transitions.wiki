@@ -49,7 +49,7 @@
 |-
 | [https://societes-plurielles.episciences.org/ Sociétés plurielles] || ???? || arxiv &amp; HAL || Humanities and Social Sciences || Episciences || 27 || 2017
 |-
-| [https://rapidreviewscovid19.mitpress.mit.edu/ Rapid Reviews: Covid 19 (RR:C19)] || 2692-4072 || any server || Multidisciplinary || PubPub ||  || 2020
+| [https://rapidreviewscovid19.mitpress.mit.edu/ Rapid Reviews: Covid 19 (RR:C19)] || 2692-4072 || any server || Multidisciplinary || PubPub || ? || 2020
 |-
 | [https://med.jmirx.org/ JMIRx Med] || 2563-6316 || medRxiv || Medicine || JMIR || 14 || 2019
 |-
