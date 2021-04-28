@@ -1,0 +1,59 @@
+{| class="wikitable"
+! Journal Title || ISSN || Preprint server(s) used || Broad Discipline || Journal URL || Notes on tools/platforms used || Number of articles published in 2020 || Publishing since...
+|-
+| Discrete Analysis || 2397-3129 || arxiv || Maths || https://discreteanalysisjournal.com/ || Scholastica || 22 || 2015
+|-
+| The Open Journal of Astrophysics || 2565-6120 || arxiv || Physics || https://astro.theoj.org/ || Scholastica || 17 || 2016
+|-
+| Quantum || 2521-327X || arxiv || Physics || https://quantum-journal.org/ || Scholastica || 162 || 2017
+|-
+| Journal of Open Source Software || 2475-9066 || github || Multi (Software) || https://joss.theoj.org/ || Scholastica + Whedon || 337 || 2016
+|-
+| Journal of Open Source Education || 2577-3569 || github || Education || https://jose.theoj.org/ || Scholastica || 1 || 2018
+|-
+| Advances in Combinatorics || 2517-5599 || arxiv || Maths || https://www.advancesincombinatorics.com/ || Scholastica || 11 || 2019
+|-
+| Discrete Mathematics &amp; Theoretical Computer Science || 1462-7264 || arxiv &amp; HAL || Maths / CompSci || https://dmtcs.episciences.org/ || Episciences || 41 || 1997
+|-
+| Fundamenta Informaticae || 0169-2968 || arxiv &amp; HAL || Maths || https://fi.episciences.org/ || Episciences || N/A || 1977 (became overlay in 2021)
+|-
+| Journal of Data Mining and Digital Humanities || 2416-5999 || arxiv &amp; HAL || Maths / DH || https://jdmdh.episciences.org/ || Episciences || 19 || 2014
+|-
+| Journal d'Interaction Homme Machine (the Journal of Interaction between Persons and Systems) || 2418-1838 || arxiv &amp; HAL || Maths || https://jips.episciences.org/ || Episciences || 6 || 2008
+|-
+| Logical Methods in Computer Science || 1860-5974 || arxiv &amp; HAL || Maths / CompSci || https://lmcs.episciences.org/ || Episciences || 84 || 2005
+|-
+| Mathematical Neuroscience and Applications || ???? || arxiv &amp; HAL || Maths || https://mna.episciences.org/ || Episciences || N/A || 2021
+|-
+| African Journal of Research in Computer Science and Applied Mathematics || 1638-5713 || arxiv &amp; HAL || Maths / CompSci || https://arima.episciences.org/ || Episciences || 3 || 2002
+|-
+| Épijournal de Didactique et Epistémologie des Mathématiques pour l’Enseignement Supérieur || ???? || arxiv &amp; HAL || Maths || https://epidemes.episciences.org/ || Episciences || 0 || 2019
+|-
+| Epijournal de Géométrie Algébrique || 2491-6765 || arxiv &amp; HAL || Maths || https://epiga.episciences.org/ || Episciences || 20 || 2016
+|-
+| Hardy-Ramanujan Journal || ???? || arxiv &amp; HAL || Maths || https://hrj.episciences.org/ || Episciences || 10 || 1978 (became overlay in 2014)
+|-
+| journal of Groups, Complexity, Cryptology || 1869-6104 || arxiv &amp; HAL || Maths || https://gcc.episciences.org/ || Episciences || 6 || 2011 (became overlay in 2020)
+|-
+| Journal of Nonsmooth Analysis and Optimization || 2700-7448 || arxiv &amp; HAL || Maths || https://jnsao.episciences.org/ || Episciences || 4 || 2020
+|-
+| Open Communications in Nonlinear Mathematical Physics || ???? || arxiv &amp; HAL || Maths / Physics || https://ocnmp.episciences.org/ || Episciences || N/A || 2021
+|-
+| Journal of Theoretical, Computational and Applied Mechanics || ???? || arxiv &amp; HAL || Maths (Mechanics) || https://jtcam.episciences.org/ || Episciences || N/A || 2021
+|-
+| Journal of Interdisciplinary Methodologies and Issues in Science || 2430-3038 || arxiv &amp; HAL || Multidisciplinary || https://jimis.episciences.org/ || Episciences || unknown || 2016
+|-
+| Management &amp; Organisations du Sport || ???? || arxiv &amp; HAL || Management Studies ? || https://mos.episciences.org/ || Episciences || N/A || 2021
+|-
+| Slovo || ???? || arxiv &amp; HAL || Cultural Studies || https://slovo.episciences.org/ || Episciences || 13 || 2017
+|-
+| Sociétés plurielles || ???? || arxiv &amp; HAL || Humanities and Social Sciences || https://societes-plurielles.episciences.org/ || Episciences || 27 || 2017
+|-
+| Rapid Reviews: Covid 19 (RR:C19) || 2692-4072 || any server || Multidisciplinary || https://rapidreviewscovid19.mitpress.mit.edu/ || PubPub ||  || 2020
+|-
+| JMIRx Med || 2563-6316 || medRxiv || Medicine || https://med.jmirx.org/ || JMIR || 14 || 2019
+|-
+| JMIRx Bio || ???? || bioRxiv || Biology || https://bio.jmirx.org/ || JMIR || ? || 2019
+|-
+| JMIRx Psy || ???? || PsyArXiv || Psychology || https://psy.jmirx.org/ || JMIR || ? || 2019
+|}
