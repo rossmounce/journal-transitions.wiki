@@ -1,3 +1,5 @@
+* This is a list of overlay journals
+
 {| class="wikitable"
 ! Journal Title || ISSN || Preprint server(s) used || Broad Discipline || Notes on tools/platforms used || Number of articles published in 2020 || Publishing since...
 |-
