@@ -19,41 +19,41 @@
 |-
 | [https://jdmdh.episciences.org/ Journal of Data Mining and Digital Humanities] || 2416-5999 || arxiv &amp; HAL || Maths / DH || Episciences || 19 || 2014
 |-
-| Journal d'Interaction Homme Machine (the Journal of Interaction between Persons and Systems) || 2418-1838 || arxiv &amp; HAL || Maths || https://jips.episciences.org/ || Episciences || 6 || 2008
+| [https://jips.episciences.org/ Journal d'Interaction Homme Machine (the Journal of Interaction between Persons and Systems)] || 2418-1838 || arxiv &amp; HAL || Maths  || Episciences || 6 || 2008
 |-
-| Logical Methods in Computer Science || 1860-5974 || arxiv &amp; HAL || Maths / CompSci || https://lmcs.episciences.org/ || Episciences || 84 || 2005
+| [https://lmcs.episciences.org/ Logical Methods in Computer Science] || 1860-5974 || arxiv &amp; HAL || Maths / CompSci || Episciences || 84 || 2005
 |-
-| Mathematical Neuroscience and Applications || ???? || arxiv &amp; HAL || Maths || https://mna.episciences.org/ || Episciences || N/A || 2021
+| [https://mna.episciences.org/ Mathematical Neuroscience and Applications] || ???? || arxiv &amp; HAL || Maths || Episciences || N/A || 2021
 |-
-| African Journal of Research in Computer Science and Applied Mathematics || 1638-5713 || arxiv &amp; HAL || Maths / CompSci || https://arima.episciences.org/ || Episciences || 3 || 2002
+| [https://arima.episciences.org/ African Journal of Research in Computer Science and Applied Mathematics] || 1638-5713 || arxiv &amp; HAL || Maths / CompSci || Episciences || 3 || 2002
 |-
-| Épijournal de Didactique et Epistémologie des Mathématiques pour l’Enseignement Supérieur || ???? || arxiv &amp; HAL || Maths || https://epidemes.episciences.org/ || Episciences || 0 || 2019
+| [https://epidemes.episciences.org/ Épijournal de Didactique et Epistémologie des Mathématiques pour l’Enseignement Supérieur] || ???? || arxiv &amp; HAL || Maths || Episciences || 0 || 2019
 |-
-| Epijournal de Géométrie Algébrique || 2491-6765 || arxiv &amp; HAL || Maths || https://epiga.episciences.org/ || Episciences || 20 || 2016
+| [https://epiga.episciences.org/ Epijournal de Géométrie Algébrique] || 2491-6765 || arxiv &amp; HAL || Maths || Episciences || 20 || 2016
 |-
-| Hardy-Ramanujan Journal || ???? || arxiv &amp; HAL || Maths || https://hrj.episciences.org/ || Episciences || 10 || 1978 (became overlay in 2014)
+| [https://hrj.episciences.org/ Hardy-Ramanujan Journal] || ???? || arxiv &amp; HAL || Maths || Episciences || 10 || 1978 (became overlay in 2014)
 |-
-| journal of Groups, Complexity, Cryptology || 1869-6104 || arxiv &amp; HAL || Maths || https://gcc.episciences.org/ || Episciences || 6 || 2011 (became overlay in 2020)
+| [https://gcc.episciences.org/ journal of Groups, Complexity, Cryptology] || 1869-6104 || arxiv &amp; HAL || Maths || Episciences || 6 || 2011 (became overlay in 2020)
 |-
-| Journal of Nonsmooth Analysis and Optimization || 2700-7448 || arxiv &amp; HAL || Maths || https://jnsao.episciences.org/ || Episciences || 4 || 2020
+| [https://jnsao.episciences.org/ Journal of Nonsmooth Analysis and Optimization] || 2700-7448 || arxiv &amp; HAL || Maths || Episciences || 4 || 2020
 |-
-| Open Communications in Nonlinear Mathematical Physics || ???? || arxiv &amp; HAL || Maths / Physics || https://ocnmp.episciences.org/ || Episciences || N/A || 2021
+| [https://ocnmp.episciences.org/ Open Communications in Nonlinear Mathematical Physics] || ???? || arxiv &amp; HAL || Maths / Physics || Episciences || N/A || 2021
 |-
-| Journal of Theoretical, Computational and Applied Mechanics || ???? || arxiv &amp; HAL || Maths (Mechanics) || https://jtcam.episciences.org/ || Episciences || N/A || 2021
+| [https://jtcam.episciences.org/ Journal of Theoretical, Computational and Applied Mechanics] || ???? || arxiv &amp; HAL || Maths (Mechanics) || Episciences || N/A || 2021
 |-
-| Journal of Interdisciplinary Methodologies and Issues in Science || 2430-3038 || arxiv &amp; HAL || Multidisciplinary || https://jimis.episciences.org/ || Episciences || unknown || 2016
+| [https://jimis.episciences.org/ Journal of Interdisciplinary Methodologies and Issues in Science] || 2430-3038 || arxiv &amp; HAL || Multidisciplinary || Episciences || unknown || 2016
 |-
-| Management &amp; Organisations du Sport || ???? || arxiv &amp; HAL || Management Studies ? || https://mos.episciences.org/ || Episciences || N/A || 2021
+| [https://mos.episciences.org/ Management &amp; Organisations du Sport] || ???? || arxiv &amp; HAL || Management Studies || Episciences || N/A || 2021
 |-
-| Slovo || ???? || arxiv &amp; HAL || Cultural Studies || https://slovo.episciences.org/ || Episciences || 13 || 2017
+| [https://slovo.episciences.org/ Slovo] || ???? || arxiv &amp; HAL || Cultural Studies || Episciences || 13 || 2017
 |-
-| Sociétés plurielles || ???? || arxiv &amp; HAL || Humanities and Social Sciences || https://societes-plurielles.episciences.org/ || Episciences || 27 || 2017
+| [https://societes-plurielles.episciences.org/ Sociétés plurielles] || ???? || arxiv &amp; HAL || Humanities and Social Sciences || Episciences || 27 || 2017
 |-
-| Rapid Reviews: Covid 19 (RR:C19) || 2692-4072 || any server || Multidisciplinary || https://rapidreviewscovid19.mitpress.mit.edu/ || PubPub ||  || 2020
+| [https://rapidreviewscovid19.mitpress.mit.edu/ Rapid Reviews: Covid 19 (RR:C19)] || 2692-4072 || any server || Multidisciplinary || PubPub ||  || 2020
 |-
-| JMIRx Med || 2563-6316 || medRxiv || Medicine || https://med.jmirx.org/ || JMIR || 14 || 2019
+| [https://med.jmirx.org/ JMIRx Med] || 2563-6316 || medRxiv || Medicine || JMIR || 14 || 2019
 |-
-| JMIRx Bio || ???? || bioRxiv || Biology || https://bio.jmirx.org/ || JMIR || ? || 2019
+| [https://bio.jmirx.org/ JMIRx Bio] || ???? || bioRxiv || Biology || JMIR || ? || 2019
 |-
-| JMIRx Psy || ???? || PsyArXiv || Psychology || https://psy.jmirx.org/ || JMIR || ? || 2019
+| [https://psy.jmirx.org/ JMIRx Psy] || ???? || PsyArXiv || Psychology || JMIR || ? || 2019
 |}
