@@ -1,4 +1,5 @@
 * This is a list of open access overlay journals
+* An overlay journal is a type of open access academic journal that does not produce its own content, but selects from texts to peer review that are already freely available online at e.g. preprint servers.
 
 {| class="wikitable"
 ! Journal Title || ISSN || Preprint server(s) used || Broad Discipline || Notes on tools/platforms used || Number of articles published in 2020 || Publishing since...
