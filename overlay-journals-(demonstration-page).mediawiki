@@ -1,23 +1,23 @@
 {| class="wikitable"
-! Journal Title || ISSN || Preprint server(s) used || Broad Discipline || Journal URL || Notes on tools/platforms used || Number of articles published in 2020 || Publishing since...
+! Journal Title || ISSN || Preprint server(s) used || Broad Discipline || Notes on tools/platforms used || Number of articles published in 2020 || Publishing since...
 |-
-| Discrete Analysis || 2397-3129 || arxiv || Maths || https://discreteanalysisjournal.com/ || Scholastica || 22 || 2015
+| [https://discreteanalysisjournal.com/ Discrete Analysis] || 2397-3129 || arxiv || Maths || Scholastica || 22 || 2015
 |-
-| The Open Journal of Astrophysics || 2565-6120 || arxiv || Physics || https://astro.theoj.org/ || Scholastica || 17 || 2016
+| [https://astro.theoj.org/The Open Journal of Astrophysics] || 2565-6120 || arxiv || Physics || Scholastica || 17 || 2016
 |-
-| Quantum || 2521-327X || arxiv || Physics || https://quantum-journal.org/ || Scholastica || 162 || 2017
+| [https://quantum-journal.org/ Quantum] || 2521-327X || arxiv || Physics || Scholastica || 162 || 2017
 |-
-| Journal of Open Source Software || 2475-9066 || github || Multi (Software) || https://joss.theoj.org/ || Scholastica + Whedon || 337 || 2016
+| [https://joss.theoj.org/ Journal of Open Source Software] || 2475-9066 || github || Multi (Software) || Scholastica + Whedon || 337 || 2016
 |-
-| Journal of Open Source Education || 2577-3569 || github || Education || https://jose.theoj.org/ || Scholastica || 1 || 2018
+| [https://jose.theoj.org/ Journal of Open Source Education] || 2577-3569 || github || Education || Scholastica || 1 || 2018
 |-
-| Advances in Combinatorics || 2517-5599 || arxiv || Maths || https://www.advancesincombinatorics.com/ || Scholastica || 11 || 2019
+| [https://www.advancesincombinatorics.com/ Advances in Combinatorics] || 2517-5599 || arxiv || Maths || Scholastica || 11 || 2019
 |-
-| Discrete Mathematics &amp; Theoretical Computer Science || 1462-7264 || arxiv &amp; HAL || Maths / CompSci || https://dmtcs.episciences.org/ || Episciences || 41 || 1997
+| [https://dmtcs.episciences.org/ Discrete Mathematics &amp; Theoretical Computer Science] || 1462-7264 || arxiv &amp; HAL || Maths / CompSci || Episciences || 41 || 1997
 |-
-| Fundamenta Informaticae || 0169-2968 || arxiv &amp; HAL || Maths || https://fi.episciences.org/ || Episciences || N/A || 1977 (became overlay in 2021)
+| [https://fi.episciences.org/ Fundamenta Informaticae] || 0169-2968 || arxiv &amp; HAL || Maths || Episciences || N/A || 1977 (became overlay in 2021)
 |-
-| Journal of Data Mining and Digital Humanities || 2416-5999 || arxiv &amp; HAL || Maths / DH || https://jdmdh.episciences.org/ || Episciences || 19 || 2014
+| [https://jdmdh.episciences.org/ Journal of Data Mining and Digital Humanities] || 2416-5999 || arxiv &amp; HAL || Maths / DH || Episciences || 19 || 2014
 |-
 | Journal d'Interaction Homme Machine (the Journal of Interaction between Persons and Systems) || 2418-1838 || arxiv &amp; HAL || Maths || https://jips.episciences.org/ || Episciences || 6 || 2008
 |-
